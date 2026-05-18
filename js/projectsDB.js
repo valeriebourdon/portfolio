@@ -1,6 +1,12 @@
 //PORJECT LIST
 let projectList = {
   "projects": [
+    {"index":"wrapped25",
+     "name":"Spotify Wrapped '25",
+     "tags":["Motion"],
+     "desc":"Defining motion across marketing and in-product experiences.",
+     "visible":true},
+
     {"index":"next25",
      "name":"Google Cloud Next '25",
      "tags":["Motion"],
