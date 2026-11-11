@@ -13,6 +13,12 @@ let projectList = {
      "desc":"Shaping a system that evolves and grows stronger with every event.",
      "visible":true},
 
+    {"index":"canva",
+     "name":"Canva",
+     "tags":["Motion"],
+     "desc":"Creating a motion identity built on clarity and flexibility of expression.",
+     "visible":true},
+
     {"index":"wrapped24",
      "name":"Spotify Wrapped '24",
      "tags":["Motion"],
