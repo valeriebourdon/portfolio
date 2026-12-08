@@ -74,7 +74,7 @@
  .imgSmallL {
    display: block;
    width: 100%;
-   grid-column: 5 / 8;
+   grid-column: 4 / 8;
    padding: 0;
    margin: 0;
    padding-top: 1px;
@@ -84,13 +84,12 @@
  .imgSmallR {
    display: block;
    width: 100%;
-   grid-column: 7 / 10;
+   grid-column: 7 / 11;
    padding: 0;
    margin: 0;
    padding-top: 1px;
    padding-bottom: 60px;
  }
-
 
  a {
    color: #a0a0a5;

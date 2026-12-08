@@ -1,6 +1,12 @@
 //PORJECT LIST
 let projectList = {
   "projects": [
+    {"index":"wrapped26",
+     "name":"Spotify Wrapped '26",
+     "tags":["Motion"],
+     "desc":"The motion system, identity, toolkit & activations for Spotify 2026 Wrapped.",
+     "visible":true},
+
     {"index":"wrapped25",
      "name":"Spotify Wrapped '25",
      "tags":["Motion"],
